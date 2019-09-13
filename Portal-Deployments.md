@@ -31,7 +31,7 @@ In the event that there is an issue that causes the Docker build or run to fail,
 This site requires a semi-automatic deployment of a new version, which can be done in a blue/green manner resulting in no site outage.
 
 Deployment process:
-* Log in to AWS console at https://<user alias>.signin.aws.amazon.com/console
+* Log in to AWS console at https://`<user alias>`.signin.aws.amazon.com/console
 * Check Route53 configuration to determine which www.affordableseattle.org instance is offline (zero weighted)
 * ssh to offline ec2 instance
 * Trigger deployment:
