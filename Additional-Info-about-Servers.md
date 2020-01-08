@@ -1,12 +1,12 @@
 # Useful Sudo Commmands
 
-to list images:
+to list images:<br>
 $ sudo docker images
 
-to delete old images:
-$ sudo docker rmi 981d13c072d0 28d2ffdea55c 229c8b57bfea  aae093603a11
+to delete old images:<br>
+$ sudo docker rmi 981d13c072d0
 
-to reboot a server:
+to reboot a server:<br>
 sudo reboot
 
 
