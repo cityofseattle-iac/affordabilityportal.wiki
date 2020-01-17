@@ -18,3 +18,7 @@ sudo reboot
 ## Portal2
 
 [https://portal2-alb-988662227.us-west-2.elb.amazonaws.com/](https://portal2-alb-988662227.us-west-2.elb.amazonaws.com/)
+
+## Test
+
+[https://portal1-test-alb-1694277966.us-west-2.elb.amazonaws.com/](https://portal1-test-alb-1694277966.us-west-2.elb.amazonaws.com/)
