@@ -10,11 +10,11 @@ https://test.affordableseattle.org/
 
 ### Connecting to EC2 instances:
 #### Test instance:
-`ssh -i <pem file> ubuntu@ec2-34-209-250-68.us-west-2.compute.amazonaws.com`
+`ssh -i <pem file> ubuntu@ec2-34-209-250-68.us-west-2.compute.amazonaws.com
 #### Prod portal1 instance:
-`ssh -i <pem file> ubuntu@ec2-54-188-104-36.us-west-2.compute.amazonaws.com`
+`ssh -i <pem file> ubuntu@ec2-54-188-104-36.us-west-2.compute.amazonaws.com
 #### Prod portal2 instance:
-`ssh -i <pem file> ubuntu@ec2-34-211-253-61.us-west-2.compute.amazonaws.com`
+`ssh -i <pem file> ubuntu@ec2-34-222-8-25.us-west-2.compute.amazonaws.com
 
 
 ## Deployments:
